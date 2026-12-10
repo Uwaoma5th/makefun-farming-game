@@ -362,7 +362,7 @@ function drawPanel(ctx, state) {
   rr(ctx, PANEL.x + 12, y, PANEL.w - 24, 40, 8);
   ctx.fill();
   text(ctx, `Sell all harvest: ${harvestValue} coins  (X)`, PANEL.x + PANEL.w / 2, y + 26, 15, '#1e8449', 'center');
-  y += 62;
+  y += 50;
   text(ctx, 'HOW TO PLAY', PANEL.x + 16, y, 13, '#7f8c8d', 'left', false);
   y += 24;
   const lines = [
@@ -375,7 +375,7 @@ function drawPanel(ctx, state) {
   ];
   for (const line of lines) {
     text(ctx, line, PANEL.x + 16, y, 14, '#5d6d7e', 'left', false);
-    y += 22;
+    y += 20;
   }
   y += 8;
   text(ctx, 'Watered crops grow a full stage', PANEL.x + 16, y, 13, '#2e86c1', 'left', false);
